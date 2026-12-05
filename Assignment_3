@@ -1,0 +1,43 @@
+# Trends-in-Software-Engineering-
+Software engineering is the process of designing, developing, testing and maintaining software applications. It continuously evolves with new technologies and changing user reqirement.
+Trends in software engineering refer to the latest new technologies, tools, methods, and practices used to develop, teste and maintain software efficiently. These trends make software development faster, more efficient, secure, and reliable.
+
+Major Trends in Software Engineering
+
+1.Artifical Intelligence(AI) in Software development
+AI is used to assist developers in writing, debugging, testing and improving software code.
+- Reduces development time
+- Helps to identify erros
+- Automates repetitive time.
+- Example: Chatgpt and GitHub copilot helps developers write code using AI.
+
+2. Cloud Computing
+Cloud Computing allows the users to store data, run applications, and access software through the internet instead of relying only on local computers.
+- Provide online storage
+- Reduces hardware costs
+- Allows access from any where.
+- Example: Google Drive, Microsoft Azure, and Amazonn Web Series(AWS)
+  
+3. Agile Development
+Agile is a flexible software development approach in which software is developed in small parts through continuous improvement and customer feedback.
+- Encourages teamwork.
+- Allows frequent updates.
+- Responds quickly to changing requirements.
+- Examples: A team develops a mobile application feature by feature
+  
+4. Cybersecurity  and Secure Software development
+Cybersecurity focuses on protecting software, systems, and data from unauthorized access and cyberattacks.
+- Protects sensitive information
+- Prevents security vulnerabilities.
+- Imporves software reliability.
+- Example: Using encryption and muli-factor authenticaiton in banking applications.
+
+5. Internet of Things(IoT)
+IoT connects physical devices to the internet so they can collect, exchange, and process data.
+- Supports smart devices.
+- Enables remote monitoring.
+- Improves automation.
+- Examples: Smart home applicances such as automatic light control and temperature, smart watches etc.
+
+Software engineering is continuously evolving with new technologies and practices. These trends help developers produce high-quality software, reduce development time, improve security and meet user's changing needs.
+
